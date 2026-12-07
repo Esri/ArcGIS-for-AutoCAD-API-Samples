@@ -23,6 +23,7 @@ Below you will find a series of samples that demonstrate how to use the ArcGIS f
 - [Change Block Symbol from Field](Samples/ChangeBlockSymbolFromField/) - Applies different block symbols to points or block references based on an attribute field.
 - [Copy Attributes](Samples/CopyAttributes/)  - Copies the ArcGIS for AutoCAD attributes from one entity and applies them to another.
 - [Copy Object Data to Fields](Samples/CopyObjectDataToFields/AutoLisp) - Copies the Object Data from a feature entity to the existing attribute fields of the feature layer.
+- [Detect Buildings Using Deep Learning](Samples/DetectBuildingsUsingDeepLearning/) - Uses ArcGIS Pro and a deep learning model to detect objects from an imagery layer in a drawing.
 - [Export Attributes to CSV](Samples/ExportAttributesToCSV/)  - Exports a feature layer's attributes to a CSV file.
 - [Label from Multiple Fields](Samples/LabelFromMultipleFields/)  - Concatenates multiple ArcGIS attribute values into one MText entity.
 - [Rotate Blocks to Field Values](Samples/RotateBlocksFromField/) - Rotates block inserts based on rotation values stored as attributes.
