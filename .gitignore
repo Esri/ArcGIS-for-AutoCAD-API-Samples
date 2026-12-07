@@ -1,0 +1,21 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+
+# .NET build output
+**/bin/
+**/obj/
+TestResults/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# AutoCAD temporary and lock files
+*.ac$
+*.bak
+*.dwl
+*.dwl2

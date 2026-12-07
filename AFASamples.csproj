@@ -1,6 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
-
-  <PropertyGroup>
+	
+	<!-- Adjust the TargetFramework depending on the version of AutoCAD or Civil 3D you are using. -->
+  <PropertyGroup>  
     <TargetFramework>net8.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
@@ -19,18 +20,18 @@
 
   <ItemGroup>
     <Reference Include="AFANet">
-      <HintPath>C:\Program Files\Autodesk\ApplicationPlugins\ArcGISForAutoCAD.Bundle\Contents\v440_R25\AFANet.dll</HintPath>
+      <HintPath>C:\Program Files\Autodesk\ApplicationPlugins\ArcGISForAutoCAD.Bundle\Contents\v445_R25\AFANet.dll</HintPath>
     </Reference>
   </ItemGroup>
   
-<!-- If not using Civil 3d, the following ItemGroup can be omitted -->
-<!-- Adjust the HintPath as needed if the installed version of Civil is not 2026-->
+<!-- If not using Civil 3D, the following ItemGroup can be omitted -->
+<!-- Adjust the HintPath as needed if the installed version of Civil is not 2025-->
   <ItemGroup>
     <Reference Include="AecBaseMgd">
-      <HintPath>C:\Program Files\Autodesk\AutoCAD 2026\ACA\AecBaseMgd.dll</HintPath>
+      <HintPath>C:\Program Files\Autodesk\AutoCAD 2025\ACA\AecBaseMgd.dll</HintPath>
     </Reference>
     <Reference Include="AeccDbMgd">
-      <HintPath>C:\Program Files\Autodesk\AutoCAD 2026\C3D\AeccDbMgd.dll</HintPath>
+      <HintPath>C:\Program Files\Autodesk\AutoCAD 2025\C3D\AeccDbMgd.dll</HintPath>
     </Reference>
   </ItemGroup>
 
