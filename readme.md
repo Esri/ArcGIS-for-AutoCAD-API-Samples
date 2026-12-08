@@ -38,9 +38,9 @@ Below you will find a series of samples that demonstrate how to use the ArcGIS f
 ## .NET Instructions
 1. [Download ArcGIS for AutoCAD](https://www.esri.com/en-us/arcgis/products/arcgis-for-autocad/overview).
 2. Clone this repository locally.
-3. Open Visual Studio 2022 or higher.
+3. Open Visual Studio 2022 or higher (Visual Studio 2026 if you are using .NET 10).
 4. Open the [project file](AFASamples.csproj) in Visual Studio.
-5. If building on a machine that does not have Civil 3D 2025 installed, update the project file ItemGroup where that version is referenced. (If Civil 3D is not installed, omit the ItemGroup and remove the Alignment to M-Aware Line sample to avoid build errors.)
+5. If building on a machine that does not have Civil 3D 2025 installed, update the project file ItemGroup where that version is referenced. (If Civil 3D is not installed, omit the ItemGroup and remove the Alignment to M-Aware Line sample to avoid build errors.) The project file will also have to be updated if you are using .NET 10.
 6. Build the solution. (Some samples require code modification.)
 7. In AutoCAD 2025 or higher, load the .NET dll created by Visual Studio. (Type ```NETLOAD``` in the AutoCAD command line.)
 
