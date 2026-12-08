@@ -20,7 +20,7 @@ You must have the following before starting this routine:
 To build the sample, complete the following steps:
 1. Refer to the [.NET instructions](https://github.com/Esri/ArcGIS-for-AutoCAD-API-Samples#net-instructions) to build the solution. 
 
-2. Update the local paths in the C# code file (lines 51, 52) and the Python code file (lines 36, 40).
+2. Update the local paths in the C# code file (lines 49, 50) and the Python code file (lines 36, 40).
 
 3. Build the dll.
   
